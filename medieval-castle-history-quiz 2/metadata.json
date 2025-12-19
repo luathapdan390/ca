@@ -1,0 +1,7 @@
+{
+  "name": "Medieval Castle History Quiz",
+  "description": "An interactive listening exercise about medieval castle layouts with built-in TTS powered by Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
